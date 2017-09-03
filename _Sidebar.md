@@ -7,5 +7,5 @@
 ## Deliverables
 
 ## Due Dates
-* Prospectus (Due Wed. Sept. 6 by 8am)
-* Github Bootcamp (Due Fri. Sept. 9 by 5pm)
+* Prospectus (Due Wednesday Sept 6 by 8am)
+* Github Bootcamp (Due Friday Sept 9 by 5pm)
