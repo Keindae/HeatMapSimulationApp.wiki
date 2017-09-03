@@ -5,3 +5,7 @@
 ## Sprint Reviews
 
 ## Deliverables
+
+## Due Dates
+* Prospectus (Due Wed. Sept. 6 by 8am)
+* Github Bootcamp (Due Fri. Sept. 9 by 5pm)
