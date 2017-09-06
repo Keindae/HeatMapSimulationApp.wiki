@@ -5,7 +5,7 @@
 ## Sprint Reviews
 
 ## Deliverables
-[Prospectus](https://docs.google.com/document/d/1Z3WnxweKRlJ1tSG_vTmZGjyIIRRouwDIy4d9FYyolQk/edit)
+* [Prospectus](https://docs.google.com/document/d/1Z3WnxweKRlJ1tSG_vTmZGjyIIRRouwDIy4d9FYyolQk/edit)
 
 ## Due Dates
 * Prospectus (Due Wednesday Sept 6 by 8am)
