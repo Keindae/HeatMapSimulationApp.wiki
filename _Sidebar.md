@@ -1,7 +1,7 @@
 ## Journals
 * [Matt's Journal](https://github.com/Keindae/HeatMapSimulationApp/wiki/Matt-Noblett---Capstone-Journal)
 * [Nam's Journal](https://github.com/Keindae/HeatMapSimulationApp/wiki/Nam's-Journal)
-
+* [Troy's Journal](https://github.com/Keindae/HeatMapSimulationApp/wiki/Troy's-Journal)
 ## Sprint Reviews
 
 ## Deliverables
