@@ -11,4 +11,4 @@ Worked with Troy on the base design for the web page, and how everything is goin
 
 ### 9/6/2017 - 30 Minutes
 Finished up the Gitboot camp.
-![](file:///Users/mattnoblett/Desktop/Screen%20Shot%202017-09-06%20at%203.08.37%20PM.png)
+![GitScreenshot](file:///Users/mattnoblett/Desktop/Screen%20Shot%202017-09-06%20at%203.08.37%20PM.png)
