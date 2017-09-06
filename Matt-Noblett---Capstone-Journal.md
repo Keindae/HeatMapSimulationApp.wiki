@@ -10,4 +10,4 @@ Worked with team members to create and finalize prospectus.
 Worked with Troy on the base design for the web page, and how everything is going to be laid out. 
 
 ### 9/6/2017 - 30 Minutes
-[Git Bootcamp](https://github.com/Keindae/HeatMapSimulationApp/blob/master/Screen%20Shot%202017-09-06%20at%203.08.37%20PM.png)
+![Git Bootcamp](https://github.com/Keindae/HeatMapSimulationApp/blob/master/Screen%20Shot%202017-09-06%20at%203.08.37%20PM.png)
