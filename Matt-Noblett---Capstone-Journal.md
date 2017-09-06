@@ -1,10 +1,14 @@
 #CIS 467 - Senior Project
 
-## 8/30/17 - 30 Minutes
+### 8/30/17 - 30 Minutes
 Set up the Github page and set up my journal. Set up a couple of new issues.
 
-## 9/4/2017 - 2 Hours
+### 9/4/2017 - 2 Hours
 Worked with team members to create and finalize prospectus. 
 
 ### 9/6/2017 - 2 Hours
 Worked with Troy on the base design for the web page, and how everything is going to be laid out. 
+
+### 9/6/2017 - 30 Minutes
+Finished up the Gitboot camp.
+![](file:///Users/mattnoblett/Desktop/Screen%20Shot%202017-09-06%20at%203.08.37%20PM.png)
