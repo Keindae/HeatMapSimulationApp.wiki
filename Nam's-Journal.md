@@ -7,3 +7,6 @@ Worked with team on the prospectus
 
 ### 9/06/2017 (30 min)
 ![GitHub Bootcamp](https://github.com/nguynam/images/blob/master/Screen%20Shot%202017-09-06%20at%202.12.06%20PM.png)
+
+### 09/12/2017 (2 hours)
+Worked on a story to add a Javascript file and use the Google Maps API to represent data.
