@@ -13,8 +13,14 @@ Worked with Troy on the base design for the web page, and how everything is goin
 Github Bootcamp completed
 ![Git Bootcamp](https://github.com/Keindae/HeatMapSimulationApp/blob/master/Screen%20Shot%202017-09-06%20at%203.08.37%20PM.png)
 
+### 10/16/2017 - 2 Hours
+Spent time reading about the D3.js library and how it works with data visualization. Worked on a little bit of HTML and CSS changes on my local machine. 
+
+### 10/17/2017 - 2.5 Hours
+Worked with team members on Feasibility Study documentation and creating a powerpoint for the presentation.
 
 
 
 
-### Total Hours: 5
+
+### Total Hours: 9.5 
