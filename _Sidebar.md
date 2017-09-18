@@ -6,6 +6,7 @@
 
 ## Deliverables
 * [Prospectus](https://docs.google.com/document/d/1Z3WnxweKRlJ1tSG_vTmZGjyIIRRouwDIy4d9FYyolQk/edit)
+* [Feasibility Study](https://docs.google.com/document/d/1qiVuKnhCLsImmVGmNaJK8rZ3dNDcvk8b2w9VERWYcmM/edit#heading=h.l5du6kpvv1t0)
 
 ## Due Dates
 * Prospectus (Due Wednesday Sept 6 by 8am)
