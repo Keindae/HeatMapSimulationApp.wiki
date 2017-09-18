@@ -10,5 +10,5 @@ Built prototype using Material Design Lite. Google maps API key:  AIzaSyAsmj6J5h
 ## 10/17/17 (2.5 hours)
 Worked on creating the feasibility document.
 
-## 10/18/17 (3 hours)
+## 10/18/17 (3.5 hours)
 Worked on creating the feasibility document.
