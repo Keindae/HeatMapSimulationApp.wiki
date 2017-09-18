@@ -10,3 +10,6 @@ Worked with team on the prospectus
 
 ### 09/12/2017 (2 hours)
 Worked on a story to add a Javascript file and use the Google Maps API to represent data.
+
+### 09/17/2017 (30 min)
+Worked on the feasibility study with team members.
