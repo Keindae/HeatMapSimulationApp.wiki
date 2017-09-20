@@ -20,7 +20,7 @@ Spent time reading about the D3.js library and how it works with data visualizat
 Worked with team members on Feasibility Study documentation and creating a powerpoint for the presentation.
 
 ### 9/19/2017 - 2 Hours
-Worked on local machine to try and get a basic D3.js overlay working. Was horrible unsuccessful..
+Worked on local machine to try and get a basic D3.js overlay working. Was horribly unsuccessful..
 
 
 
