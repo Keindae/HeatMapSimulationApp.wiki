@@ -12,3 +12,5 @@
 * Prospectus (Due Wednesday Sept 6 by 8am)
 * Github Bootcamp (Due Friday Sept 9 by 5pm)
 * Feasibility Study (Due Week of Sept 18 by 5pm)
+* (9 Oct) Sprint report posted by noon. Don’t forget to tag a commit as “sprint1”. Sprint 1 Presentations. Sprint 1 Presentations and team eval 2 due by 5:00pm
+
