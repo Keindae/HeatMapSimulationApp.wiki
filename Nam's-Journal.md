@@ -14,4 +14,7 @@ Worked on a story to add a Javascript file and use the Google Maps API to repres
 ### 09/17/2017 (30 min)
 Worked on the feasibility study with team members.
 
-# Total Hours (5.5 hours)
+### 09/26/2017 (30 min)
+Created a milestone and assigned all stories to it.
+
+# Total Hours (6 hours)
