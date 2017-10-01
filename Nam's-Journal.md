@@ -17,4 +17,7 @@ Worked on the feasibility study with team members.
 ### 09/26/2017 (30 min)
 Created a milestone and assigned all stories to it.
 
-# Total Hours (6 hours)
+### 10/01/2017 (3 hours)
+Worked on showing the city boundaries on the map. Had to figure out how to load a GeoJSON file correctly.
+
+# Total Hours (9 hours)
