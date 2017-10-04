@@ -20,4 +20,7 @@ Created a milestone and assigned all stories to it.
 ### 10/01/2017 (3 hours)
 Worked on showing the city boundaries on the map. Had to figure out how to load a GeoJSON file correctly.
 
-# Total Hours (9 hours)
+### 10/04/2017 (2 hours)
+Reorganized how I was loading in all of the JSON files and added them to a map so that each one can easily be retrieved and changed.
+
+# Total Hours (11 hours)
