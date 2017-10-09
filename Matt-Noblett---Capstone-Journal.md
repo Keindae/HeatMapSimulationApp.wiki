@@ -23,7 +23,15 @@ Worked with team members on Feasibility Study documentation and creating a power
 Worked on local machine to try and get a basic D3.js overlay working. Was horribly unsuccessful..
 
 
+### 10/8/2017 - 4 Hours
+Worked on fixing some of the web page and setting up mobile view for the webpage. Also worked on the documentation with team members and sprint documentation. 
+
+
+### 10/8/2017 - 2 Hours
+Worked some more on the sprint 1 progress report and working on the powerpoint. 
 
 
 
-### Total Hours: 11.5 
+
+
+### Total Hours: 17.5 
