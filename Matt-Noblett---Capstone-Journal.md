@@ -28,13 +28,17 @@ Worked on fixing some of the web page and setting up mobile view for the webpage
 
 
 ### 10/8/2017 - 2 Hours
-Worked some more on the sprint 1 progress report and working on the powerpoint. 
+Worked some more on the sprint 1 progress report and working on the powerpoint.
+ 
 
 ### 10/9/2017 - 1 Hour
 Spent time finishing up the Sprint 1 Documentation and finishing up the powerpoint. 
 
+### 10/10/2017 - 30 Minutes
+Created and sent out survey for the end of sprint 1 to get end user feedback to help direct Sprint 2
 
 
 
 
-### Total Hours: 18.5 
+
+### Total Hours: 19
