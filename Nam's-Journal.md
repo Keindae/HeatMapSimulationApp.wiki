@@ -23,4 +23,7 @@ Worked on showing the city boundaries on the map. Had to figure out how to load 
 ### 10/04/2017 (2 hours)
 Reorganized how I was loading in all of the JSON files and added them to a map so that each one can easily be retrieved and changed.
 
-# Total Hours (11 hours)
+### 10/08/2017 (3 hours)
+Met up with team to go over sprint presentation.
+
+# Total Hours (14 hours)
