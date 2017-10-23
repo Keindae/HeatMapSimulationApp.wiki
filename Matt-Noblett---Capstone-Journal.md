@@ -37,8 +37,11 @@ Spent time finishing up the Sprint 1 Documentation and finishing up the powerpoi
 ### 10/10/2017 - 30 Minutes
 Created and sent out survey for the end of sprint 1 to get end user feedback to help direct Sprint 2
 
+### 10/23/2017 - 3 Hours
+Spent time creating Jsons for school data and setting it up to display onto our google map. 
 
 
 
 
-### Total Hours: 19
+
+### Total Hours: 22
