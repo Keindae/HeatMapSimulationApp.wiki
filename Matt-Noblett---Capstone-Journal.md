@@ -40,8 +40,11 @@ Created and sent out survey for the end of sprint 1 to get end user feedback to 
 ### 10/23/2017 - 3 Hours
 Spent time creating Jsons for school data and setting it up to display onto our google map. 
 
+### 10/25/2017 - 3 Hours
+Spent time working on School filters and getting Jsons with the correct data to use within the web application. 
 
 
 
 
-### Total Hours: 22
+
+### Total Hours: 25
