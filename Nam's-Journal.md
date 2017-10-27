@@ -26,4 +26,10 @@ Reorganized how I was loading in all of the JSON files and added them to a map s
 ### 10/08/2017 (3 hours)
 Met up with team to go over sprint presentation.
 
-# Total Hours (14 hours)
+### 10/16/2017 (2 hours)
+Looked up park locations for each city.
+
+### 10/26/2017 (3 hours)
+Entered in all park locations in a geojson file and uploaded them to github for the time being. All parks are now being shown on the map.
+
+# Total Hours (19 hours)
