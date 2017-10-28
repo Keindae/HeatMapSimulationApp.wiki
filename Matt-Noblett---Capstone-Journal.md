@@ -43,8 +43,8 @@ Spent time creating Jsons for school data and setting it up to display onto our 
 ### 10/25/2017 - 3 Hours
 Spent time working on School filters and getting Jsons with the correct data to use within the web application. 
 
+### 10/28/2017 - 4 Hours
+Worked on finishing up Json pieces for Urgent Care, Schools and hospitals. Started work on D3 piece. Shows up, and has accurate data. Need to expand on this. 
 
 
-
-
-### Total Hours: 25
+### Total Hours: 29
