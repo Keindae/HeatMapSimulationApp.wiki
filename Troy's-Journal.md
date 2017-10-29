@@ -12,3 +12,9 @@ Worked on creating the feasibility document.
 
 ## 10/18/17 (3.5 hours)
 Worked on creating the feasibility document.
+
+## 10/18/17 (3.5 hours)
+Worked on creating the feasibility document.
+
+## 10/29/17 (4 hours)
+Worked on getting demographics data.
