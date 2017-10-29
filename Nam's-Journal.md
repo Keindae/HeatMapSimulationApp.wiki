@@ -32,4 +32,7 @@ Looked up park locations for each city.
 ### 10/26/2017 (3 hours)
 Entered in all park locations in a geojson file and uploaded them to github for the time being. All parks are now being shown on the map.
 
-# Total Hours (19 hours)
+### 10/29/2017 (2 hours)
+Worked on the sprint 2 document and presentation.
+
+# Total Hours (21 hours)
