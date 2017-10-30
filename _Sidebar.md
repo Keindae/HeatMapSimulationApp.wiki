@@ -8,6 +8,7 @@
 * [Prospectus](https://docs.google.com/document/d/1Z3WnxweKRlJ1tSG_vTmZGjyIIRRouwDIy4d9FYyolQk/edit)
 * [Feasibility Study](https://docs.google.com/document/d/1qiVuKnhCLsImmVGmNaJK8rZ3dNDcvk8b2w9VERWYcmM/edit#heading=h.l5du6kpvv1t0)
 * [Sprint 1](https://docs.google.com/document/d/109Vq_xZhDfpA0T5YfvEo_cxuCCLToSRMo4cMT-tUqX4/edit#heading=h.n5jhbjccmdus)
+* [Sprint 2](https://docs.google.com/document/d/1sd8xhXpYcIqEKk0lGOhJ0cPqTgpz4sU72qAU-RycZSQ/edit#)
 
 ## Due Dates
 * Prospectus (Due Wednesday Sept 6 by 8am)
