@@ -13,8 +13,13 @@ Worked on creating the feasibility document.
 ## 10/18/17 (3.5 hours)
 Worked on creating the feasibility document.
 
-## 10/18/17 (3.5 hours)
-Worked on creating the feasibility document.
-
-## 10/29/17 (4 hours)
+## 10/25/17 (4 hours)
 Worked on getting demographics data.
+
+## 10/29/17 (6 hours)
+Had skype meeting to discuss finishing our sprint.  Worked on finishing up the shading functionality for non geographic data
+
+## 10/30/17 (1 hour)
+Worked on finishing up documentation, merging development branch into master branch.
+ 
+## Running Total: 21 hours
