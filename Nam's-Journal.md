@@ -35,4 +35,7 @@ Entered in all park locations in a geojson file and uploaded them to github for 
 ### 10/29/2017 (2 hours)
 Worked on the sprint 2 document and presentation.
 
-# Total Hours (21 hours)
+### 10/30/2017 (1 hour)
+Put the finishing touches on the sprint 2 documentation.
+
+# Total Hours (22 hours)
