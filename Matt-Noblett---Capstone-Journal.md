@@ -49,4 +49,7 @@ Worked on finishing up Json pieces for Urgent Care, Schools and hospitals. Start
 ### 10/29/2017 - 4 Hours
 Spent time working with team members on documentation for our Sprint 2 Progress Report. 
 
-### Total Hours: 33
+### 10/30/2017 - 2 Hours
+Worked with team members to finish up Sprint 2 Documentation and finalize progress report presentation. 
+
+### Total Hours: 35
