@@ -46,5 +46,7 @@ Spent time working on School filters and getting Jsons with the correct data to 
 ### 10/28/2017 - 4 Hours
 Worked on finishing up Json pieces for Urgent Care, Schools and hospitals. Started work on D3 piece. Shows up, and has accurate data. Need to expand on this. 
 
+### 10/29/2017 - 4 Hours
+Spent time working with team members on documentation for our Sprint 2 Progress Report. 
 
-### Total Hours: 29
+### Total Hours: 33
