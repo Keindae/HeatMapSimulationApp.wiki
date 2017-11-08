@@ -38,4 +38,7 @@ Worked on the sprint 2 document and presentation.
 ### 10/30/2017 (1 hour)
 Put the finishing touches on the sprint 2 documentation.
 
+### 11/08/2017 (4 hours)
+Worked on filtering data based on the city selected. Also worked on map zoom to show a close up of the city selected. 
+
 # Total Hours (22 hours)
