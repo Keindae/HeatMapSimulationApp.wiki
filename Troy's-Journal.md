@@ -21,5 +21,17 @@ Had skype meeting to discuss finishing our sprint.  Worked on finishing up the s
 
 ## 10/30/17 (1 hour)
 Worked on finishing up documentation, merging development branch into master branch.
- 
-## Running Total: 21 hours
+
+## 11/05/17 (1 hour)
+Had Skype meeting discussing sprint 3 planning and responsibilities.
+
+## 11/08/17 (3 hours)
+Completed tutorial on the D3.js framework.
+
+## 11/12/17 (1 hour)
+Skype meeting to discuss finishing up sprint 3.
+
+## 11/13/17 (2 hours)
+Worked on finishing up sprint 3 documentation.
+
+## Running Total: 28 hours
