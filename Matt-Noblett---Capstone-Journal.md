@@ -52,4 +52,10 @@ Spent time working with team members on documentation for our Sprint 2 Progress 
 ### 10/30/2017 - 2 Hours
 Worked with team members to finish up Sprint 2 Documentation and finalize progress report presentation. 
 
-### Total Hours: 35
+### 11/10/2017 - 1 Hour
+Worked on cleaning up D3 Element and worked on deliverables for Sprint progress report.
+
+### 11/12/2017 - 2 Hours
+Worked on progress report with team members and had a small team meeting to wrap up the sprint. 
+
+### Total Hours: 38
