@@ -41,4 +41,10 @@ Put the finishing touches on the sprint 2 documentation.
 ### 11/08/2017 (4 hours)
 Worked on filtering data based on the city selected. Also worked on map zoom to show a close up of the city selected. 
 
-# Total Hours (26 hours)
+### 11/12/2017 (2 hours)
+Worked on the sprint documentation with the team.
+
+### 11/13/2017 (1 hour)
+Worked on the sprint presentation and talked about future plans.
+
+# Total Hours (29 hours)
