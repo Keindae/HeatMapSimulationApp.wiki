@@ -47,4 +47,7 @@ Worked on the sprint documentation with the team.
 ### 11/13/2017 (1 hour)
 Worked on the sprint presentation and talked about future plans.
 
-# Total Hours (29 hours)
+### 11/28/2017 (2 hours)
+Worked on the presentation poster.
+
+# Total Hours (31 hours)
