@@ -50,4 +50,7 @@ Worked on the sprint presentation and talked about future plans.
 ### 11/28/2017 (2 hours)
 Worked on the presentation poster.
 
-# Total Hours (31 hours)
+### 12/06/2017 (2 hours)
+Fixed the zoom feature where the map wouldn't readjust the zoom when a city was deselected.
+
+# Total Hours (33 hours)
