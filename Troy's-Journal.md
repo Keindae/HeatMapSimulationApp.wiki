@@ -34,4 +34,10 @@ Skype meeting to discuss finishing up sprint 3.
 ## 11/13/17 (2 hours)
 Worked on finishing up sprint 3 documentation.
 
-## Running Total: 28 hours
+## 12/2/17 (2 hours)
+Worked on writing script for video, and completing the abstract.  Also discussed final steps before our final presentation.
+
+## 12/4/17 (5 hours)
+Worked on the Economy section of the app.  Gathered data, calculated shading percentages, and created JSON data file.  Finished filter logic and shading.
+
+## Running Total: 35 hours
