@@ -40,4 +40,7 @@ Worked on writing script for video, and completing the abstract.  Also discussed
 ## 12/4/17 (5 hours)
 Worked on the Economy section of the app.  Gathered data, calculated shading percentages, and created JSON data file.  Finished filter logic and shading.
 
-## Running Total: 35 hours
+## 12/11/17 (3 hours)
+Worked on final report.
+
+## Running Total: 38 hours
