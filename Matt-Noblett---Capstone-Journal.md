@@ -58,4 +58,10 @@ Worked on cleaning up D3 Element and worked on deliverables for Sprint progress 
 ### 11/12/2017 - 2 Hours
 Worked on progress report with team members and had a small team meeting to wrap up the sprint. 
 
-### Total Hours: 38
+### 12/8/2017 - 2 Hours
+Worked on Video Demo and lightning presentation with team members
+
+### 12/11/2017 - 2 Hours
+Worked on final report with team members
+
+### Total Hours: 42
